@@ -1,0 +1,11 @@
+D:\katayoon\oop c#\form2\form2\bin\Debug\form2.exe.config
+D:\katayoon\oop c#\form2\form2\bin\Debug\form2.exe
+D:\katayoon\oop c#\form2\form2\bin\Debug\form2.pdb
+D:\katayoon\oop c#\form2\form2\obj\Debug\form2.csproj.AssemblyReference.cache
+D:\katayoon\oop c#\form2\form2\obj\Debug\form2.Form1.resources
+D:\katayoon\oop c#\form2\form2\obj\Debug\form2.Properties.Resources.resources
+D:\katayoon\oop c#\form2\form2\obj\Debug\form2.csproj.GenerateResource.cache
+D:\katayoon\oop c#\form2\form2\obj\Debug\form2.csproj.CoreCompileInputs.cache
+D:\katayoon\oop c#\form2\form2\obj\Debug\form2.exe
+D:\katayoon\oop c#\form2\form2\obj\Debug\form2.pdb
+D:\katayoon\oop c#\form2\form2\obj\Debug\form2.exe.config
